@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vesalio</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var p = location.pathname;
+  if (/^\/vesalio(\/|$)/i.test(p) && !/^\/Vesalio(\/|$)/.test(p)) {
+    location.replace('/Vesalio' + p.slice('/vesalio'.length) + location.search + location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<p>Page not found. <a href="/Vesalio/">Go to Vesalio</a></p>
+</body>
+</html>
